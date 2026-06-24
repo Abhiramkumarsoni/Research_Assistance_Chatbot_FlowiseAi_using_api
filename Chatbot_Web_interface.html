@@ -1,0 +1,165 @@
+index.html => <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Assistant Chatbot</title>
+ 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+ 
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+ 
+        .content {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+ 
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+ 
+        h1 {
+            margin: 0;
+        }
+ 
+        h2 {
+            color: #2c3e50;
+        }
+ 
+        p {
+            line-height: 1.6;
+        }
+ 
+        .features {
+            margin-top: 20px;
+        }
+ 
+        .features ul {
+            line-height: 2;
+        }
+ 
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="header">
+        <h1>AI Research Assistant</h1>
+        <p>Your Learning Companion for AI, Research, and Technology</p>
+    </div>
+ 
+    <div class="content">
+        <div class="card">
+            <h2>Welcome</h2>
+ 
+            <p>
+                This AI-powered Research Assistant helps students understand
+                concepts related to Artificial Intelligence, Machine Learning,
+                Data Science, Research Methodologies, Programming, and more.
+            </p>
+ 
+            <div class="features">
+                <h3>Features</h3>
+                <ul>
+                    <li>Concept Explanations</li>
+                    <li>Research Paper Summaries</li>
+                    <li>AI & Machine Learning Guidance</li>
+                    <li>Programming Assistance</li>
+                    <li>Project Ideas and Recommendations</li>
+                    <li>Step-by-Step Learning Support</li>
+                </ul>
+            </div>
+ 
+            <p>
+                Click the chat icon at the bottom-right corner to start
+                interacting with the AI Research Assistant.
+            </p>
+        </div>
+    </div>
+ 
+    <footer>
+        © 2026 AI Research Assistant | Powered by Flowise
+    </footer>
+ 
+    <!-- Flowise Chatbot Embed -->
+    <script type="module">
+        import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js";
+ 
+        Chatbot.init({
+            chatflowid: "b359f719-e2cc-40e2-9c17-0c04f433f656",
+            apiHost: "https://cloud.flowiseai.com",
+            chatflowConfig: {},
+ 
+            theme: {
+                button: {
+                    backgroundColor: "#3B82F6",
+                    right: 20,
+                    bottom: 20,
+                    size: 55,
+                    dragAndDrop: true,
+                    iconColor: "white",
+                    customIconSrc: "",
+                    autoWindowOpen: {
+                        autoOpen: false
+                    }
+                },
+ 
+                chatWindow: {
+                    welcomeMessage:
+                        "Hello! I am your AI Research Assistant. How can I help you today?",
+ 
+                    backgroundColor: "#ffffff",
+                    height: 700,
+                    width: 400,
+                    fontSize: 16,
+ 
+                    starterPrompts: [
+                        "What is Agentic AI?",
+                        "Explain RAG with an example",
+                        "What is a Large Language Model?",
+                        "Give me AI project ideas"
+                    ],
+ 
+                    botMessage: {
+                        backgroundColor: "#f7f8ff",
+                        textColor: "#303235"
+                    },
+ 
+                    userMessage: {
+                        backgroundColor: "#3B82F6",
+                        textColor: "#ffffff"
+                    },
+ 
+                    textInput: {
+                        placeholder: "Ask your question here...",
+                        backgroundColor: "#ffffff",
+                        textColor: "#303235"
+                    }
+                }
+            }
+        });
+    </script>
+ 
+</body>
+</html>

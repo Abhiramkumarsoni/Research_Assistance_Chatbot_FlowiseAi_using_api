@@ -1,0 +1,5 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "c:/Flowise_chatbot/.vscode/excel-pq-symbols"
+    ]
+}
